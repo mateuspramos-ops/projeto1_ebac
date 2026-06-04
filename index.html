@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CinemaClub — Sua casa no cinema</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════ HEADER ══════════════════════ -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon">◈</span>
+        <span class="logo-text">Cinema<em>Club</em></span>
+      </a>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="#about">Sobre</a></li>
+          <li><a href="#featured">Em Cartaz</a></li>
+          <li><a href="#contact">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ══════════════════════ HERO ══════════════════════ -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <img
+      class="hero-img"
+      src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=1600&q=80"
+      alt="Interior de um cinema clássico com poltronas vermelhas"
+    />
+    <div class="hero-content">
+      <p class="hero-eyebrow">Bem-vindo ao</p>
+      <h1 class="hero-title">Cinema<em>Club</em></h1>
+      <p class="hero-sub">A experiência cinematográfica que você merece.</p>
+      <a href="#featured" class="btn-primary">Ver em cartaz</a>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Role para explorar</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ SOBRE ══════════════════════ -->
+  <section id="about" class="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <span class="section-label">Nossa história</span>
+          <h2 class="section-title">Feitos para <em>apaixonados</em> por cinema</h2>
+          <p>O CinemaClub nasceu da crença de que assistir a um filme é muito mais do que uma atividade — é uma experiência transformadora. Desde 1998, reunimos os melhores títulos, as melhores salas e uma comunidade apaixonada pela sétima arte.</p>
+          <p>Nossa curadoria abrange clássicos atemporais, lançamentos exclusivos e ciclos temáticos que celebram o cinema em toda a sua diversidade cultural e artística.</p>
+        </div>
+        <div class="about-image-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=700&q=80"
+            alt="Projetor de cinema vintage em funcionamento"
+            class="about-img"
+          />
+          <div class="about-badge">
+            <span class="badge-number">25+</span>
+            <span class="badge-label">anos de cinema</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Parceiros / Distribuidoras -->
+      <div class="partners">
+        <p class="partners-label">Distribuidoras parceiras</p>
+        <ul class="partners-list">
+          <li>
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Warner_Bros._Entertainment_logo.svg/320px-Warner_Bros._Entertainment_logo.svg.png"
+              alt="Warner Bros"
+            />
+          </li>
+          <li>
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Marvel_Logo.svg/320px-Marvel_Logo.svg.png"
+              alt="Marvel Studios"
+            />
+          </li>
+          <li>
+            <img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Sony_pictures_logo.svg/320px-Sony_pictures_logo.svg.png"
+              alt="Sony Pictures"
+            />
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ EM CARTAZ ══════════════════════ -->
+  <section id="featured" class="featured">
+    <div class="container">
+      <span class="section-label">Programação</span>
+      <h2 class="section-title">Em <em>Cartaz</em></h2>
+
+      <div class="movies-grid">
+
+        <article class="movie-card">
+          <div class="movie-poster">
+            <img
+              src="https://images.unsplash.com/photo-1620416982370-78cc6e10d974?w=500&q=80"
+              alt="Poster do filme Além das Estrelas"
+            />
+            <div class="movie-overlay">
+              <span class="movie-genre">Ficção Científica</span>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3>Além das Estrelas</h3>
+            <p>Uma jornada épica pelo cosmos que questiona os limites da existência humana.</p>
+            <div class="movie-meta">
+              <span>⭐ 9.1</span>
+              <span>2h 34min</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card">
+          <div class="movie-poster">
+            <img
+              src="https://images.unsplash.com/photo-1635805737707-575885ab0820?w=500&q=80"
+              alt="Poster do filme Sombras do Passado"
+            />
+            <div class="movie-overlay">
+              <span class="movie-genre">Drama</span>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3>Sombras do Passado</h3>
+            <p>Um drama intimista sobre memória, perda e recomeço em uma cidade desconhecida.</p>
+            <div class="movie-meta">
+              <span>⭐ 8.7</span>
+              <span>1h 52min</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card">
+          <div class="movie-poster">
+            <img
+              src="https://images.unsplash.com/photo-1616530940355-351fabd9524b?w=500&q=80"
+              alt="Poster do filme O Último Verão"
+            />
+            <div class="movie-overlay">
+              <span class="movie-genre">Romance</span>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3>O Último Verão</h3>
+            <p>Dois estranhos se encontram numa tarde de agosto e reescrevem suas histórias.</p>
+            <div class="movie-meta">
+              <span>⭐ 8.3</span>
+              <span>1h 48min</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card">
+          <div class="movie-poster">
+            <img
+              src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?w=500&q=80"
+              alt="Poster do filme Código Zero"
+            />
+            <div class="movie-overlay">
+              <span class="movie-genre">Suspense</span>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3>Código Zero</h3>
+            <p>Uma trama de espionagem que mantém o espectador na beira da poltrona do início ao fim.</p>
+            <div class="movie-meta">
+              <span>⭐ 8.9</span>
+              <span>2h 10min</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card">
+          <div class="movie-poster">
+            <img
+              src="https://images.unsplash.com/photo-1485846234645-a62644f84728?w=500&q=80"
+              alt="Poster do filme A Cidade Invisível"
+            />
+            <div class="movie-overlay">
+              <span class="movie-genre">Fantasia</span>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3>A Cidade Invisível</h3>
+            <p>Magia e realidade se fundem nesta fábula visual de rara beleza cinematográfica.</p>
+            <div class="movie-meta">
+              <span>⭐ 9.4</span>
+              <span>2h 22min</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card">
+          <div class="movie-poster">
+            <img
+              src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=500&q=80"
+              alt="Poster do filme Noite Funda"
+            />
+            <div class="movie-overlay">
+              <span class="movie-genre">Terror</span>
+            </div>
+          </div>
+          <div class="movie-info">
+            <h3>Noite Funda</h3>
+            <p>O terror psicológico em sua forma mais pura: silêncio, escuridão e o desconhecido.</p>
+            <div class="movie-meta">
+              <span>⭐ 8.5</span>
+              <span>1h 40min</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ CONTATO ══════════════════════ -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Formulário -->
+        <div class="contact-form-wrap">
+          <span class="section-label">Fale conosco</span>
+          <h2 class="section-title">Entre em <em>contato</em></h2>
+          <form class="contact-form" action="#" method="post" novalidate>
+            <div class="form-group">
+              <label for="name">Nome</label>
+              <input type="text" id="name" name="name" placeholder="Seu nome completo" required />
+            </div>
+            <div class="form-group">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" placeholder="seu@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="subject">Assunto</label>
+              <select id="subject" name="subject">
+                <option value="">Selecione um assunto</option>
+                <option value="ingresso">Ingressos</option>
+                <option value="programa">Programação</option>
+                <option value="parceria">Parceria</option>
+                <option value="outro">Outro</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Mensagem</label>
+              <textarea id="message" name="message" rows="4" placeholder="Escreva sua mensagem aqui..."></textarea>
+            </div>
+            <button type="submit" class="btn-primary">Enviar mensagem</button>
+          </form>
+        </div>
+
+        <!-- Info de contato -->
+        <div class="contact-info">
+          <div class="info-block">
+            <h3>Nos acompanhe</h3>
+            <ul class="social-list">
+              <li>
+                <a href="#" title="Instagram" class="social-link">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor"/></svg>
+                  Instagram
+                </a>
+              </li>
+              <li>
+                <a href="#" title="Facebook" class="social-link">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                  Facebook
+                </a>
+              </li>
+              <li>
+                <a href="#" title="YouTube" class="social-link">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.97C18.88 4 12 4 12 4s-6.88 0-8.59.45A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.97C5.12 20 12 20 12 20s6.88 0 8.59-.45a2.78 2.78 0 0 0 1.95-1.97A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+                  YouTube
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="info-block">
+            <h3>Venha nos visitar</h3>
+            <address>
+              Av. do Cinema, 1001<br />
+              Bairro das Artes — São Paulo, SP<br />
+              CEP 01310-100
+            </address>
+          </div>
+
+          <div class="info-block">
+            <h3>Horários</h3>
+            <ul class="hours-list">
+              <li><span>Segunda a Quinta</span><span>13h – 23h</span></li>
+              <li><span>Sexta e Sábado</span><span>11h – 01h</span></li>
+              <li><span>Domingo</span><span>11h – 22h</span></li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ FOOTER ══════════════════════ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon">◈</span>
+        <span class="logo-text">Cinema<em>Club</em></span>
+      </a>
+      <p>© 2026 CinemaClub — Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
